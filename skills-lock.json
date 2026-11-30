@@ -62,14 +62,14 @@
       "sourceType": "node_modules",
       "skillPath": "skills/archetypes/lernapps-explainer/SKILL.md",
       "version": "0.18.5",
-      "computedHash": "aaaf5a7ef727f5425b7e5a74e6c56806603eeb5230ec71a6c9591b249ea4db53"
+      "computedHash": "3fe862b779d7bf7693124a7c766793fdffadb6d8cb647280d6dbdd3915133d22"
     },
     "lernapps-explainer-design": {
       "source": "@lernapps/tooling",
       "sourceType": "node_modules",
       "skillPath": "skills/archetypes/lernapps-explainer-design/SKILL.md",
       "version": "0.18.5",
-      "computedHash": "6678ceae49bf8260b3ef24c67ef732307e0a4a72ba3ae2d1fff68641b9ab7c7f"
+      "computedHash": "2d112d4029b66059626c0c1c981b3be78115008d3947678d1a9beb419f7ff198"
     },
     "lernapps-explainer-self-assessment": {
       "source": "@lernapps/tooling",
