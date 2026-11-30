@@ -9,7 +9,7 @@ begründen mit bekannten Sätzen, üben, in eigenen Worten begründen.
 
 ### Das brauchst du hier
 
-Wiederholung ohne Aufgaben für das Kapitel „Das Haus der Vierecke“. Besondere Vierecke: parallele Seiten, rechter Winkel,
+Wiederholung mit zwei Aufgaben für das Kapitel „Das Haus der Vierecke“. Besondere Vierecke: parallele Seiten, rechter Winkel,
 Quadrat, Rechteck, Raute, Parallelogramm, Trapez und Drachen mit ihren Eigenschaften. Symmetrie: Symmetrieachse und
 Punktsymmetrie. Dazu ein Selbsttest mit Rückmeldung je Baustein und die Checkliste, wann Lernende bereit sind.
 

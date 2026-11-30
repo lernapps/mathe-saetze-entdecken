@@ -61,7 +61,9 @@ Wenn du wissen willst, welche Vierecke zusammengehören, probierst du aus, welch
 Die Ecken *A* und *B* bleiben liegen. Du ziehst *C* und *D* von Gitterpunkt zu Gitterpunkt, zwischen zwei Punkten liegt 1 cm. Mit der
 Tastatur wählst du eine Ecke mit der Tabulatortaste und bewegst sie mit den Pfeiltasten. Stelle der Reihe nach
 ein: zwei Paare paralleler Seiten, vier rechte Winkel, vier gleich lange Seiten, und dann alles zugleich.
-Lies jedes Mal unter dem Bild ab, was sich ändert.
+Lies jedes Mal unter dem Bild ab, was sich ändert. Eine Symmetrieachse ist eine Gerade, an der du die Figur
+spiegeln kannst, sodass sie auf sich selbst fällt. Punktsymmetrisch heißt: Nach einer halben Drehung (180°)
+um einen Punkt fällt die Figur auf sich selbst.
 
 Interaktiv: Ein Viereck *ABCD* auf einem Gitter, *A* = (0 | 0) und *B* = (5 | 0). Drei Stellungen von *C* und *D*: *C* = (5 | 5), *D* = (0 | 5): alle Seiten 5 cm, zwei parallele Seitenpaare, vier rechte Winkel, vier Symmetrieachsen, punktsymmetrisch. *C* = (5 | 3), *D* = (0 | 3): Seiten 5 cm, 3 cm, 5 cm, 3 cm, zwei parallele Seitenpaare, vier rechte Winkel, zwei Achsen, punktsymmetrisch. *C* = (8 | 4), *D* = (3 | 4): alle Seiten 5 cm, zwei parallele Seitenpaare, kein rechter Winkel, zwei Achsen, punktsymmetrisch.
 
@@ -95,7 +97,7 @@ Eigenschaften im Haus der Vierecke:
 - Rechteck | Parallelogramm mit vier rechten Winkeln
 - Raute | Parallelogramm mit vier gleich langen Seiten
 - Quadrat | Rechteck und Raute zugleich
-- Drachen | zwei Paare benachbarter gleich langer Seiten
+- Drachen | zwei Paare benachbarter gleich langer Seiten (benachbart: Die Seiten stoßen an einer Ecke zusammen)
 
 **Merke: Achtung**
 
