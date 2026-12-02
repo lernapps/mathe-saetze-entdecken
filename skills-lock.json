@@ -69,7 +69,7 @@
       "sourceType": "node_modules",
       "skillPath": "skills/archetypes/lernapps-explainer-design/SKILL.md",
       "version": "0.18.5",
-      "computedHash": "2d112d4029b66059626c0c1c981b3be78115008d3947678d1a9beb419f7ff198"
+      "computedHash": "98474bff680673dc570ffda40677ed328a7bfbca56480b5921b2bc06d246a845"
     },
     "lernapps-explainer-self-assessment": {
       "source": "@lernapps/tooling",
